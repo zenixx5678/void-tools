@@ -1,0 +1,22 @@
+.venv/
+.tmptest/
+.pytest_cache/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# runtime data (portable mode / logs)
+data/
+portable.flag
+error.log
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# local reference sources of the original projects (not part of the app)
+Silent-PC-Optimizer-main/
+SmartDownloadsSorter-main/

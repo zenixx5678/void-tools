@@ -1,0 +1,6 @@
+# VOID Tools — runtime-зависимости приложения
+PySide6-Essentials>=6.7
+psutil>=5.9
+
+# Для сборки .exe и разработки (установите дополнительно):
+#   pip install pyinstaller pillow pytest
